@@ -1,0 +1,21 @@
+{
+  "name": "dainikchintak-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@fastify/cors": "^11.2.0",
+    "axios": "^1.13.5",
+    "dotenv": "^17.3.1",
+    "fastify": "^5.7.4",
+    "node-cache": "^5.1.2"
+  }
+}
